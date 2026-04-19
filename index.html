@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ABS Electrics Services — NAPIT-Registered Leicester Electrician · 4.9★ from 110 Reviews</title>
+<meta name="description" content="ABS Electrics Services — professional NAPIT-registered Leicester electrician with 20 years of experience. Rewires, consumer units, EV chargers, EICR testing. 4.9★ from 110 Google reviews. 2.8K followers on Facebook. Call 07771 956 741.">
+<style>
+:root {
+  --primary: #1e3a8a;
+  --accent: #dc2626;
+  --accent-dark: #991b1b;
+  --gold: #facc15;
+  --muted: #475569;
+  --text: #1f2937;
+  --text-muted: #6b7280;
+  --bg: #ffffff;
+  --bg-alt: #f5f8fc;
+  --card-bg: #ffffff;
+  --border: #e2e8f0;
+  --shadow-sm: 0 2px 8px rgba(30,58,138,0.08);
+  --shadow-md: 0 8px 24px rgba(30,58,138,0.14);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: var(--text); font-size: 1rem; line-height: 1.6; background: var(--bg); -webkit-font-smoothing: antialiased; }
+img { max-width: 100%; display: block; }
+a { color: var(--accent); text-decoration: none; }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+/* HEADER */
+.header { position: sticky; top: 0; z-index: 1000; background: rgba(255,255,255,0.98); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); transition: box-shadow 0.2s ease; }
+.header.scrolled { box-shadow: var(--shadow-sm); }
+.nav { display: flex; align-items: center; justify-content: space-between; padding: 14px 24px; max-width: 1200px; margin: 0 auto; }
+.brand { display: flex; align-items: center; gap: 12px; }
+.brand-logo { width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, var(--primary), var(--accent)); display: flex; align-items: center; justify-content: center; color: white; font-weight: 900; font-size: 1.1rem; letter-spacing: -0.5px; box-shadow: 0 2px 6px rgba(30,58,138,0.3); border: 2px solid var(--gold); }
+.brand-name { font-weight: 800; font-size: 1.1rem; color: var(--primary); letter-spacing: -0.3px; line-height: 1.1; }
+.brand-name span { display: block; color: var(--accent); font-size: 0.8rem; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; }
+.nav-links { display: flex; gap: 28px; list-style: none; }
+.nav-links a { color: var(--text); font-weight: 500; font-size: 0.95rem; transition: color 0.2s; }
+.nav-links a:hover { color: var(--accent); }
+.nav-cta { display: inline-flex; align-items: center; gap: 8px; background: var(--accent); color: white; font-weight: 700; padding: 10px 20px; border-radius: 8px; transition: transform 0.2s, box-shadow 0.2s; }
+.nav-cta:hover { transform: translateY(-1px); box-shadow: 0 6px 16px rgba(220,38,38,0.45); background: var(--accent-dark); }
+.hamburger { display: none; background: none; border: none; cursor: pointer; padding: 8px; }
+.hamburger span { display: block; width: 24px; height: 2px; background: var(--primary); margin: 5px 0; transition: 0.3s; }
+@media (max-width: 900px) {
+  .nav-links, .nav-cta { display: none; }
+  .hamburger { display: block; }
+  .nav-links.open { display: flex; flex-direction: column; position: absolute; top: 78px; left: 0; right: 0; background: white; padding: 20px 24px; box-shadow: var(--shadow-sm); }
+  .nav-cta.open { display: inline-flex; width: calc(100% - 48px); margin: 0 24px 16px; justify-content: center; }
+}
+
+/* HERO */
+.hero { position: relative; min-height: 640px; height: 90vh; max-height: 780px; overflow: hidden; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, var(--primary) 0%, #0f1e4d 100%); }
+.hero-bg { position: absolute; inset: 0; background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/7QCEUGhvdG9zaG9wIDMuMAA4QklNBAQAAAAAAGgcAigAYkZCTUQwYTAwMGFiYzAxMDAwMDkzMGEwMDAwMjYwZDAwMDBkYjBlMDAwMGE1MTAwMDAwOGQxMjAwMDA1OTE3MDAwMDk2MWEwMDAwZjkxYzAwMDA3YjFmMDAwMDgwMmEwMDAwAP/bAIQABQYGCwgLCwsLCw0LCwsNDg4NDQ4ODw0ODg4NDxAQEBEREBAQEA8TEhMPEBETFBQTERMWFhYTFhUVFhkWGRYWEgEFBQUKBwoICQkICwgKCAsKCgkJCgoMCQoJCgkMDQsKCwsKCw0MCwsICwsMDAwNDQwMDQoLCg0MDQ0MExQTExOc/8IAEQgBOwNTAwEiAAIRAQMRAf/EAIcAAQEBAAMBAQAAAAAAAAAAAAABAgMEBQYHEAABAgIDCwgIBAUFAAAAAAABAAIDEQQSIRATFDEyQVBRYJGhICIzQGFxgdEFMEJScrHB8HCAkuEVI0NTkFRiY4LSEQADAAECAwcFAQEBAQAAAAAAAREQICEwMWFAQVFxgZHwobHB0fFQYOFw/9oADAMBAAIAAwAAAAH7WjVggFAsqAAAAQWABAQCBaABUFQVBQAICwAWAIABAIIAoi2IVOqc3b7P0J8f0/vPhTl1wcxYCBUS2EQlJRJYJni6vY551s+f2+1ev2O/1EO5wSWSIgzrLUzqHH4fu+EfbJd5CFgqCgBKgqCkKgsAhAKgsAACoKgqUAJQAAiQLQkILBQABAhbLBw8o4vU6FjfT7EJYAiI0qFEgdc53QmnoTzx2+vx58L1OYeB6rtdXPteb250Z9F5HfnRh3p0ZHedHnOfNzLPB97wV+0sazbBUoCLBUFASgAEEAgUIVBUoSgBKBAIACghCrAAAQBBFVCoBKgi1IVEJYiWBACoi+L0c/U808R6Hl8XY5JhN75p6rh6rzOD5L6P2up0Luczs+h9Z854ru9KckmpNTp+z2d8Hm+l8/8AQI8H3fC479nY3m2CgqEqUAIKiKzarItiAQgoABCgAJQAgqUBQQCBaJIihCoioUSqyiwKgIBCxAgILJRBflvqflfqeWfBeV6PW8z7Lrvs/L1weB938J9v5/N8l1ezydjn6T67yOHPkfov51+iej5P55Hq8PreU+q1vp8X0HV7PZ8DwPf+f9/n6t8L2/E479kNSiKgqWqiSpRAsAAAAAQqCwFhFgqCoWoSoKAgqFqAhKiLAQCCxF1AEisq1IQkXUgSwQACBA+X+o+W+o5HwHR73F5v2PY6/wCheFzeX8d938J93xdn43j5c8Po9vq+p0ccfV/Qvzj7nu+b831fVZ5vI6/v+Jns977P4n7Xn8bwPf8An/f7XkvE9rxeK/Y3N1KQqVVhKiKhNM2rcl1cDbCOSZG+fi9k+fvd8821LMrBLCgAAqARNJCwiotqIsgqC3IESslqQtyKgsQIACCxBZEshdSQqF+X+o+X+i5Z8jx/bTqepfF9lydL8z+2nzHX9zn63b93r8/y77q+Vy/HY9ro+x1vLfeTsdL4R90PnvoLwcnn+N7/AIHvc3A8X2PH479fY1KhLcjSQ0zUqQ0zS3FXTI0yTTKNMioLcw0iqyNIioKgWCxCoKiSotqCxCoFyKgIBCwKgELEKgIEBELBRCyIz8z9O2+XfUTb5h9OPmM/Tj5Dzf0DHle38L7k+e6Xs8ns8H1foeR8y+lel4XzU+lR81v6EsqcNeP7Hjx9cl3FgqLKgqCoSpDTI0kXSEqIqCoKgqKqIqCyUINMjTIqCsjUlCCoLEKkNSCoKgsQqQqQ1ILIKyWs0IDKNSSqkKzF3JE1JCpJakLxck6vPxc0lVHZ4LIWxIslL4/q+VH1lrcgCCoKhLESoKgqCoKgqDUg0yNMjTI1EKgqCpDUgtyKgqCpDUgqRdMjURKgrI1JCpFqCs0skWoZRJahUQ1ICQ1ILILGTUkkqRaiKyqslqBEKhXl+n5h9VcXWdMjTI0yNMk1JDTNSsjTI0hakTTNKg1IKgqDUgqCpDSQtyNMisjTI1ELENMlqIsSqyNMisosgrJdMDTA1JDUkNMiyCsipIrI0yCCySNTIqSqgsSWpDUkLIXXm+h559Nc3WdMq0yjUgqEqQ0yNMqtyTSFqIqEqCoKircyNMq0yNXKLcF0yKgqStSIrI1JDTI0yNSCswtzDUkTTKasiqyLcyNSCsqqSNSCpRGYqQ1IsuUWsyNMw0zDSQrMNM1SCslvR7nTPo7x2zdwTcgqQ0wNsDbCzSStMstXCtsDbA1cF2wTbA2wNMjTI0yNMjTMNsJdzKqgrMTbMXTKKyNMK0wjcyqso1IKiKyKyNSQqCs0rIx73h1fX8PYrJKkiyKuZDUgrJaiCCsrakjUkNdTs9Y9+wlQlZVpgaZVpkamRplGmVaZGmaVBUhpBpkaZhtmG2FaZGmUaYG2BpkaZycs9HpHHMo1MjTMNMqqCso0xbKylrI1JI0yqso1JDTMXTI1MjUkLcCskskNSS3TKKyKkNMw0kXUgrJbwcvFHv2W5kpJKJLBLBLAkNSCpDVxK5GBtkbb7R0WNFuRqZpWRpkaZhpmG2BthG5lWmRpmG2BpmG5kaZhtgbYGpkaZkamS6YGmBuZGmCbmYumYbYGmYaYGmRZIamRuZGmBpiy6mYbYG5mGmYb4w9+lyzYJYJYJYQRIElgItQlkhpJVshpkbmRpmLyOMm5kbYLuZibmRpkaYG5mLtgbYG5mG2BpgaZJqZGmC8mcw2wNzBdsQ2wNuMbmZGmZW2BphG3GNzMTczDczDbBdMi3CtMI0yNMw0yXV4+Q+gFzAklglhBDNi8PG6svoa6O67U4tyahSEQEIW5hpmVplWmBtiLtimmBqZknI47WmYbYG5mLtiHI4xtiRyTBNsF3OTjqMWNTI0yNSCsjTA0wNzMNMSOSYG2BrtdIer5bNamSaYS7YlbYG5kumYaZGpmxULebr9ivoEtxJYhAlhBLJZHT6++mve30+1Lzb4dyc2bnUQGbCLFhImdZBCyZrbjxHM4bXK4hy64fROjMK2wjbjptxjbA2wNzA1cDczDsZ4YckwNzA2wNsQ2wNMw2wXUzE3Mw2wXWZxHNeOmpBUiaYGmS6khpkaZhq4G5IumRe30u6e/ZdYgJLESwiyMtSXyfO+lL873PT4ZeG7447uZblLLZLCCJLDMsGdZlZ1ms9Pu9GXHLwaOa8WrOS8VORxjk4tcJycvV545GIckyNMytsU0yNMw0yNMDcyNM0sgqCyCpCpCoWpErIqQ1INT1PJKiqSLEKWotXN1Yw5Bi6pxdzqds969besc0xa0hEIiwSyIsqSpZNRJLFZ1FzKMiJnWSBcyyJLCdHvdBcW2WWiVEqRNMrd3NKlHd6QBBFpCgEKCAdjr1OXhsUCKSSrY1Iyoy0MzYxNjLRMzZcNZF4OzZGkstEUCghQcfb6vaPT1LvNSxKhbkm7xxOVwq55w2OWSiWRBbM6ySWLCQzcqlhJrMM0Z8/0Ogs1nUopAiVGWpGtZ2KUUkUsUAhYSoUWgghRAUlgCwCWCURYRYJYRRM7hjWOSyhSwAWUKIU4u31uyf//aAAgBAQABBQLYasr28pzHhVtp3KiMF2NKu3qBKrKdwbJEJjixYUU+M5yDeou2mdEa1YRDWEQ1hMNYRDWEQ0IjXcgxWtWEQ1hENYRDWEQ1hENYRDWEQ014dsxS496bDoDVgMJYDCWAwlgMJYDCTKLDYbr4DIiwGEsBhLAoSwKEsChLAoSwKEn0IBUaNfG7LUrpVEiiGsOYsOYsOYmUpjrj6U0HDGrDGrDGplIY+4+M1iwxiwxiwxihxREuUXL2WpPTKlmb+RAdzIuVyJ83kULEqNl7LUnplSekhmTsJhKkRWPaqPkRcqC4NdhENUiI11z2VAitYsJhrCYahva65RsvZak9MqT0gE1gkRPguZco/RxcpjC44K9PhOYmuqnGH0ZwV5er05SkqMZPVGy9lqT0ypPSQMtU3IVGyIuXDfUOGFRY18uPiXtmGlYaVhpT3VjR8tUbL6tJFNaXIw3KenKT0yjwnF8KC4OVME2KiuFSJBeXXh6vD1eHqHRnFRn3x15ery9Xl6vL1R6OQVRsvrEOIWIUhqjvaU3TdO5pa4OHIi0Vrk+E6GmUtzUyktddpUWQobOU5waKJbsuRNYG5qvEdXiOrxHV4jq8R1eIyFCenwyxMiuYmUxOcXnB4gV4jK8RleIyvEZXiMhRC5YtoCJqJRE5paqIyZ2pc0OTGBg/yjmahRobRGjtcAJfkehRGARiD+HrHlhfGrj8mbjJV1PYeEy+KJAqCegH6QawuThV009T64RLqbXlqc4u6tPQj0QED1Wamp8h1Jc4aJqhYtBvaUCZ1poG4D1J6mpqanynOkg6exZVRVFVKHUXeqcmCWijDZLSruoOqS9eyI5ic4uOhpqamp6AOk5cq3q01NT0KPwo/9oACAEDAAE/AdFTuw6M9+Jtms2Jno4+07daqTBvTpZsY0pQI/8ATP8A18rnpFljXarN+kmUZ7xNsMka5LAYv9p25OhuhETaWHGJiShBzmglpE/vco8AvY5ssY45k+EWWOaWntEk2ivcJiG4jXJYFF/tO3J0MtMiJEZkNGwLITJDEwWa7FDpb3OANHc0H2jm4KlMa4NrAG2yaFg8EHk+zJel/wCj3n6KK4saS1tcj2RYsMif6Z+/9lSn14j3FpYT7JxixDRsJ1WC06oYO5qo3pOJEexpDZOOYHzXpV5YxhGMPHyKaZtB7ApxKzbBVtra8VkvFelodYwao5ziR8k2JSgLYTT21v3UB8Uk3yGGDMQZ2r0uP5jfhHzKClowelHVKlVsqtXPqkoMS9ua6U6pnJPiQ6c0Mr3twM5HX9fmmxI0MhroYLcVZszvRjm2QE8yvjmtMeKBNolDaMxP1PyX8Yf7jeK/jD/cbxUeO6M6s7usxAIaNlckqBTSLHxJ6gcf6lzX/dq9MRLGM8d2JSUlLSUKkvh4j4HEqRHMY1jZZL8w0lJS9RLky5MtBBHSs1P1ktn5aQ//2gAIAQIAAT8B0bFp0KHYX2jMLTwUT0yPYYT2uMuAmqFSb+ysccyDL71aSqnUVVOor0tQz0wHY/6H6brnoaJzns94THh98FVOoqqdRVU6ipHVo2tVa2Vla0lGOR7Z3rCP953ovrggurA2ET1qNQnMc4NBcMx7PNURkSDEY+qRI29xsPBCKT7Z3oxz753rCP8AkO9CMfen4zCiCRP3j0Y/Ezu+pTsZ70WD3lTojmMm0lttpGpVpNnKsZTlrsUOO5xAMJze0qDnQt7FUHvJgkNai4/AfLRj8TO76lHH4p0IAFNhiJWa7E4IgtEm2kCzvCgF5rXwAYqsuM1BONSbrKcBmKg4vFRcfgPlox+Sw944q9WzThNAGHbKapBk0uZaRbVOrPLtTfSJmJtEs/cobxEyJyOc55fRXga1eRrTWysCi5R8OA0Y15biV9OofpCvx1D9IV9OofpCpsRzbWwaw9ot/wDP2FKFSO/c5UR0nuDZSYANdp8gBvV+OofpCvx1D9IV+PYO4AaSjURkS0iTvebY7771RqPeQRWrVnFxJx2/hRP1M9qZ6YmpqfU56Gn16fWpqan6qd2fXpdSnyJ9SnyJ9Zn1eelJcifqP//aAAgBAQAGPwLYfEsR2pnnumW1Fixbc2kDvKy27wstu9Zbd4WW3estu9c1wPceRa4DvWW3estu9Zbd6y271lt3rLbvWW3erCDsxZlOsCnE5zjjtWTxPmsnifNZPE+ayeJ81k8T5qbRI955HOE1k8T5rJ4nzWTxPmsnifNZPE+ayeJ81k8T5qcPmuC7RYdl4PfctWdYj9+Kz/fitXfcItsWdZ1nWO5aVnWdZ1ZcjfF57Lwbh7OS1O7zyZ9nJdcjfF57LwbjkCcU1+y5uvVcand5UziX7IVbnhcMxNZPALFwXNuRvi89l4NxyksXEKZFxqd3lSCxcVapi5YJhZJWSd1wXI3xeey8G45N77g+L6G41O7yprEEOy4CslZKyUTrTbkb4vPrNgWLTsG4ZApvNOO543AM6dzTjKySskrJKtsCsxZlklZJWSVklTNyN8Xn1nsWpWY9OQ4num1TGLk6ivqrbVq77ss5+SrcqZxJz/fOy8jiX8t5b2LpV0q6VdKulXSLKCtCsK5w3LvXNfILpF0i6RdIukX8x9bs2htXN3K1T1bVWhSH+UnIt3qQZ4/kfk5viuZMfh7MLEPy+2EDvsU5tPjsjYJq2zaqwkdymTPZeqTw0Vi0Li/DbpOGw1k59vUOaZKZx/lo/9oACAEBAQE/If8AhulCUv6CXf7ginex0Tv/ACTjCb71PJYZvPL+RewRwbYffiT/AIa42oXmDY+SPF7Cl03/AKH6bovufKvyfyv7PhX5P5X9n8r+xlO8Yh6Nnc9SR/Kn8qfwv7P4U/gT+BP4E+jY0/8AmHoW937X88R5Xe83Ivbd++r77777zVSn3c0OVy3Ldr7NcB57776oreN8pvU/ff8ABuT2dHqv+X3r7v2WF1eXku9nQ9q/Z/BQ6HtQaStvR9eWH4VNHsu71Oj7V+zo+1fsXg+1fseRQ/B7f+Y27c8ObPgR8CPgX/ome/bx/wCZB9b+VhtfgS9v3pc6Pu+x8946U3U3fQbrr3b0fULH0z/l31n5WPrF9kL5UI35HSKwk33dzaPH0T+7PmvEWO5PuuN0mt2nOCVHt8e7G8qpNk+V8WdZ8Op8aCCx12mPpn++vaPrPysfWL7Ie6Tm3EfD+wX7JWc09/R4W+Q/uz5rxIIrPiT9kmZeW6fLyHq5iE5dV9x++hNH8g/uhs0aj8B/UVP2x9M/5d9Z+Vj6xfZH0PH0jB9992fLeI+dU+cx+8kt3LrP1hfMHEkvFw6T3Og9zoPc7laPvvs8fTO0CQ7yBLn7dyP9z6z8rD9aTa3nRDqaEku2HIisVvyjwxUotXfzY8kxN310AANVPjN8x8tybKfyD+QfyD+Qchc5LH0zsqlKUYeLc0Pc75hGuYN7f7aNAqvrmv0xadW5PTuK85cvVD6teScv/Dwp68/f9073vw/blnavV6f+irbd2y8+/wCmbl6ZEFaOU3V5K/vtNLov+ytWitzTG62sfe5fPQ6T6/o6T6/o6T6/o+S/o6T6/ob+79f0Ic2+/wChlJfZ+pzA8ua9hPgdRZ97bL7IeyT4e/r3d7Pjv6Pjv6Pjv6Pjv6Pjv6GCbFXo+egkkSWyXJdjpf8AjFpETXgzv39X4YwiNPqVX5cvm/8Aav8AlXUtlkdyC/8Aw65pf+Pv/VX/AJ+/7t411Uv/AMIuLquq/wCFf8qDLil/wL2q6bxKUpez+ExYr7N3tQ1Iq96be3C17BSl4lzdN7JS/wCDf8KlL2elKUpS67wL2y8C9suqlKUpS9kuujvc4UBb76t+0GVRHfeXpxb/ALtKXstLwb2m5v8Ap0pTvAdVR8H56Tv3FsXgXXS67rpeJS9huilKUpSlKUpS4vaaUpS6LwLqpSlKUpdFKUuKUum5pS6LilKUuLqv+deBdVKUpSl0XTeNeHSlKXXc3sk9ErEr7+z0ubwqXTc0uLx7razUDxIPs6RLfY3a7rvYu6JEFSsvDpdd0XNKUpS8S/aPAY0Rt4NTh3Tddw2Upe3NuTyu+ULD4tLopct5k158K5ur63JoaVN4t37l00pSlKUpcUuijTxRb2C9jbcad7xveJlE+w0ciwUpe/wJcNPnsvvilKUpSlKUuLilxc0pS4pS6LquW/mjElyKeXAva73FTarv3E7NSG9C4F2HmEFkUpSlI7KeWKUpSlKXF0Upf8C8GEJ2BLz3IG3iQH27Dz5uvcmQef8AkrmhelT8L4MxCEJ/kc3Bevwv5U7A5rG6F03xdqhCcNaOvb+Zi4KL2qEIQhCEIQhCEwhCExzdOyUuhXtL/wBle2Xsr4i/3f/aAAwDAQECAQMBAAAQgMEArDAAAuM6Kz0+8Ousyyeu8ck8+BFBAVKXAsc9Mb84+U5bYzNU8IAgEMw8MMEMQt+Oe++OOY44wwjwxdYwwlsUwjfvysMm2wZtAi31/wARYNrCBbDACIAIE0hjqCAmMsccITJLKDezQGCRBRl1a8/ornl7Tr4832AhNcXfutEgPJM94w9MEuNPOMMaPA/e5yoT/jitBOKG+AKhVDA+xgtmyteywDynDDwkJBTPMYweLecQSYPz32/dGMvKZANOMSeWr+hduFPvUTa7dQESsyYLDsasofHAAcSVRWieujLITLKICeMDlIWRYIR7k/8AkfPgYklSA3TmQigxnQMIfHwH4Kxb7/xBTijizRIOVWUnHXzRpzyA1sArhmleAva0wRwwwxDQRgYxwhjzCzzjCCBTx/4lGWVV0yiihWCwVWbw0ekgJiqDjxz10wgzwwBQgQwAwQR63w6RzSxVGkWTBlzlWjxCRhhR/TomiBWmgJgYwsQp5zD/AKye62Q89NtBtx2UMyUsBq5MOs20AY8m+KpaOkoWmD4BrMOCzmCEkASiCyxnpcjuqnFT/XxxSOuVi4Mm6I2KHP3ZRMuPjt4hMpVtSiOONxCgCJsIINoZjBFKSwsEiKkqc+YiKOE57DKqBiRdhIizIyWjmLQ48oe+886222++2gw+oE6+cEcGow8p44Ww/X2i+mgh20690NlZMqoZS8VQ022sc0A4ga0AG0oOY80MkcEMAZjeO+QZwlN0MgU4YM6WOGXpBeTWUqU9uDvNkwU8M9CVQgIQggQggx88U5YEItU0IqODfXM8tv8ApwCAKTxeWDhMDHKdJsOfZCCPyICUJDJm8iOnKUSCKAPDw7J3ChCGLPO9oCMr1Ko+ePDPn4RVcle8RU1Q6j4g3+V8UXcdZcYFZTPFMNTNlvPN9KKKqDxZY6e9njLK6fFgdQMTfNUx09Ogx8bWQecWRJIhjRFVbJj2PKtqAP8AQULRaXrE1BKtmHyoHBSzcywjHHSQIYK3sY6tyI6BLINLbFJCBMc4L4ua4P1cgclFAGxSQlmz7gQJrDX74ce8C4+cFUQhRCDd7zLUIb6iPmP/2gAIAQMBAT8Q/wANaLi4XCZNlcthPHfmvIa5K6L9zn2YhqttkmPm0+fKd6f+PeJTvXxf3P8AJeuK+N15bl7NfUpSlFonBfDmZphCEFqSz09M2PyffgE6j5A714jlqibU+q6ua6F9W9jbub/Uh30I5D17hWbHJHj8n34i5d/jKNd5yZg+FOHNV4dzv9K0nelzzb+o7ZkfI6nsNgF2ET3jvPobGLkkS6LkOEm3U/4KnH8fxGgYIynult5Lf0wQ9gAr3Ai32XheWFxdc1TRNFxB6JwpoYj5qryqH7CC+BwOdK4waMl8+T5eQ9Et25Lq0eIvd7nmvVs9hqlVOc3zJXwTbfTcUEzW2wm+rk0XkpsNVylfcQdOduuzrHmYmnchCZfFnAgu8VTbN3mi3OfMnviBL6iyQirVaJqLdJN+5+QQIqSbY0to5peO0T7yXkB7rL3XfkNNVrkWxbb3rotnsrP7X7Hxf2NldiRJEO5c3zbe70O8ZR6bilKXgTsE0S4Q+NzZMvL822fk6/BiXm+w2HyTbpdE+54L4uqyEHx5Sa0PiLDQszbxdT0d69GhBRSSLe9tv1osTSxDH2RZmmCwuIsrgPS9a4KH2a5WJoaITS8zKxCEIQhBDxCCfBhMvRCC0TXD0GhZemarrnYJmaL/AIizMwmITK4K7HvwoTEJw5wXrQ+A1wnmCRNKxMMWi5hNLFxgYh4TMwg+wTMxCC1LgC1TjwnClGtEwuBRM8ubQtSxMJhKknImiEzCEFqZBYhCC0PEw80ubwFh4gtstE0XSh8K6EPS8MSwpdE0QWicRYhOFMzMIf/aAAgBAgEBPxBcJ4elcuG9S4FKIctLkOyn4PdH5wX26IPyHuhyVJKhqJrdStvmXfzw+00pS4b4TFqSb5Kn8hn8hiyrXLY9PysJ8zBXXa/dMfwGfymfymNXNl6ZvBeFmlLij4i00lxS4rnKkOfOJXw2Oce5K/8AaX8TdRprmTF1W9vvblejk+ou3PRbeU9TOTM9Yh+7+yv/AEnO0nWj0YqLZbOeEX8l10uHhMpS5vCmaJQpSl1/Xy3ec+4gm4fQRKxUy09j71yVgmTZC+I35MW1XfCUV8O/kfbX5Frd+Y6EkK+Y+L05pc3N4k00pS8b6+S114t9x4V7fPAQLVlP3W66p7rqPMI18miK9PU3ZvedvcfoR38lGPwb0EeY/Q5w+b0lLwZoXBuX2H2D1KZPMfOkTXKjTkOVXzYb3+zveg7nPyNmalst8U6wVrmXKk95L8o2zqDrCXxPds9pHqhPVZoo8IYtLKJjfZGXK2fNNJp+jPkn4Pgn4Pkn4GKc8AKejf12CXsXj7rz8fqicO42ObNwHwT8HwT8Hg+Y094Mubrb0L/Cb9DOk/Grm/IzeY6BRti38oUuH/wU404T10uG8XNKXNxSlKXFxSlKUpSlKUuKUuaUuKXTSlyhvFLialzS5vFUuilxcN6FopSlOemizSlEyiZSlLmlKUpSlLopS4pRPQ3obLmlxS4pc3hqXFKUpSlzS8G4o83O2u9kCei5peBS4UvDTLreKXQ8XXcrilynqYnwLpZcLrfAZcrTdATGxFKUpS4N9tPDygsUepPFKUuFKXClKUpSlLwLhcN4N5vEel5uFKXgXTMXFxcKPgTFKXRdDy8PXNN0NF0LfEx5iYQ+A//aAAgBAQEBPxBKCH2Wf5jw2kt3EPfLNuepCGV9X1GhwLdtKPoePuvqJWrjPDy0XNwTyYmhjwyDRBdov+a9udwgZIgCGE7yXvOXiHJV9+Xqel4Rs7xv3Ia78S82LpeWTBCHlf79OfRy8XntUxNbq/EI91+5KEN9z7BSKrmtCc3NxdFKPNwtVLqpS4pSlL2el4103RdFHovA7z7luPuQ8eNTwo1M1PbElTCl5JvbRIeiqTVrx3a2Piv5Pgv5xK+S/k+W/k+W/k+W/kUtoV81NiysXVeG+1UvGpSlGUpdb1XLFy9xlnQ75UkvFO7Y74HhDPCspePs1dNNNNLDKk0uTPnU1vVdeY1MtGlWm295989dZRUVRSjNFfO0t9FzbvPqQyPW8B33qvrVlPjXS+DS9tum6qXQ2UuKXFG8bk3o51/81hU8GCsPBfnlofznyddcoj2N+54pQyUK02zQoU2BSLnkmn0XefSlGsa8O+olZ6wfz/2fP/7w5w7DpOJz9XjYvul+7rQmLjUuXil4d4NLpfCZS6bopcUbwylxctj+9KiWbaN4KH9zfrpb1HtvRml9EPfkbtCc3WzRE/8AS3D3MbDbb5tvR8j4Mo3xO80um5uh5uhifEum4uaXjvRSlLrpSjZS6m8fXyuKXgQIXY99hjTnKrdE8/NrML4zxHK4U6i22Oh8+h8+2r7MYySVb5IW6fNR7YrvDmi5nI8cbOs+fUfmbORUXmovfHwnjqp6Li8O61h6EMTLm6KXFy9VzS4PgUpSjZcUuKMo8fW8xJftWRyrfntglJq4Pnib7x8k8hL4zxCFc1ypcvM6EXjH+8Nl5n4oldeqqoUx3Kc6ILZlO8OdVzo0fvnxn8DgwjmyjXmmKNcl8hT+6WPhPE3K0Uui6ZicOlKUpSlxdKGUpSlLro3oeKMpS6bqpR5p9TzEvifEuYDe0L5PxiQgyTUfLdTuPmfseFdt2/mYNQvhodx/Vfo/sv0f2f6HOFVIu4f3BM+E8S9Tei6Lm4uIIR3mOny3PdKe8EdbOpfY2NDnJruay+DcUuEXD1tlKUbwxYbKUpS4bKUui62y4+plSZ1hKTB3YNnsSTxeLYBWR19K1hKHJ3Kje5c+QhMAc5ptD+Mfwj+EVpS+UUdFz/Agrexm96+v2P6fJiIInrW/vputSubcnj4DxDwmUpcLRdFzS6A6UG7ZecPQ5mZ0fodm1fNKbdTn3yDjw+wXNGyjeq6aXKwy62ylKXRT6HBDC+xfFoWLVqPnPxXcPRRT0zd9D2hdJJP/ANbn6obQyPkpP0ovT8kE7ut08bv7H5H4eVIu29+5vT7h6SxytbfzdvuXeb+6r60fVl6ZWGUoilKXFLilLwD0xcKUpSlEMpcUpcXg0pS5eql10uHwKL8KzcJo8dCU/cufrXXRRRR0OAhNG5PuH8YIWA8D5+RyM5Zl4vuNhlRreYn6Pde7GN91l5myDbkEp403eoZ0IdKHSh0IdKHLrytXvv2TzFgpBJGySXJIWaXRS6qUuS6rpuaUpSl03FKUuExspSlxdV13Fw83Fyx4uKXDyxmdXNFQl2TqbfDx9yI67khOX3nK9lv5zQylLqWilKXRdVKUuKUvCuaXFxSlwuLm4uLwGylLilxdNKUo8NlKUuFKXMJOt3eT5r0N7+46922/H7ehddKIWq4uijKXNKUuilzcXDEyjLlPFKNlKUpc0oy4pc3FzRspSlKUui4o2UebilKUuKUbLlspSlKXCKXRc0eLi4omNlzcrkuLi6KUpcUo8XNxSlKUpcJlKUpc0pcXFGylxS4ZR6mylKUuKUpRvFKXMMqw83FxS6LpuKXVSlLilLil4NxS5umlxcUpSlLi4o3i4o2UpSlKXFKUuLi4pSlKUpS4JlKNlKUpSlGyl0UvAb1XNKXN0UpS4o2UpSlLilKXRSlKUuLijZSlKUumlLpuFLi5upMubmlLwqUbKUuq4pS6LopSlKXCjebmjZc3ClLi5KXFKNlKXFKUo2XNwylLlsuaUo2Upc0pdFxcUpS5uKUuKUpS5uUXFxS5bKUpcUpSlKXFKUbKMuilxSlGy6boeLilKUuKUpS4XgFKLQpSlLmlKUuaUuKUpSlKUpSlKUuFKIpSlLilGylKUpSlKUpSlw80uaXF0V5ELvXuQ+8uSlGylKNlKUuilzSlKXFKUbKUuFKUpSlKUpSiZSlKUpSlKJlwpSlwomUpSlKUpdINlKUpRspS5ZSlKUuKUWOV9/uhLSE7yeNY7vbNl50t1OateKUbKUpcqUo2UuGy4bKUWwsilKUpSlKUuFLgmUpcKUpSlxS4pS4uaXJcUZSlKUpSlGylKUoylKUpcXFGy4UpSjZS4bKUpSlzS4bKUpSlGy6LNApSlzSlKUpSlKXFKUT1gMUpSlLhSlKU3G8GylKUpSlKUpSlKUpSlKUbKUuFKUpSlGKUpSlKXFKUpSlxS6KPLwpSlLwAFKUpSlKUpSlKUpSlwpRMpS4WXMeIt9yZufGfQQk9zHfXqbEylKUpSl0qUuKUpSlKNlxcUpSjeilKUpcXRSlzSjZdDy9NKUukUpcUW/qMpdNKUpSlyUpSlKUuFKUpcUpSlLilKUpSlKUbwpcKXNzRvDxRvVSlKUbLilLqeh4eKXRRPQrhS70Efvv7MeF7fdS+T/Q616vClKUpS4UpSlLkpSlKXClKUugpSlxSlxS5KUuKUpSlGylKUuDZS6A+EAFwXDmGPNLijxdQKUuFGylKUuFKUpeCAUpR6AugUpS4UugUpcLqBRilKUbwuKUpcUuLm6noeXh6mUpTbRSlwpRspSlwpSlLwAFKXClKN4UpSlKUpSlKXClKUpRso2XUBspSlLhS4UpSlKUWHl64ieJzxQ5F7uFSlKUuKUpSjeSjeFKUpSlKXJSlLhSjwXClKUuKUpRspS4UbKUpRpS5msfld36DopKbo/lsvoKHKFKUpRvClGylLhSlKXLy8PLGciYUE7jgl9RX3MW49LzR4qUbKUuVKMUusSlKUpSlKUpZJuZq2k+vcdWQhvqUpSlKUpS4UbKXClKUbLhSg8DFGylKUpSlKUpSlLopcMeWxm0Qq7HRdxMTyLgHh4pclKXJRb7CK+QJ9ylLilKUuFLhSlGyjS1Oe6eaThJj7VOl4J7lhSlLwQBhvI2UuCXNHqhLyNPydKN4pSlKUpSlKXClKUbLhiHl6t30KAlHeuYk9u3jywI2Ex6bh6nkvmYl9+hreu8yaa5prkx1SaVV7LeqE+IIC4XI3hS5HgugUbLhRspS4UpvrbxaosiE6IUpSlGy4XFKUuaUuGy64NaGUET5RiKTeTccir3Pn9Riam54oZ3Dkyx4eh4eGMZykOWBYFp+7cV6MTWzjx4OBcKUugUpSlLilKUpSlKUpSlKUuKNlzcGyl0QSwT4zLw8QeXl+B+2czwqjuXuPAXyZbds8PDITQ8PDw8cFsLBMpSlEiSrhujUe595c3NKUpS4pSlLlK8t3003VSjZR6d6Hsm1Xzi8YOSc6pa/DoXx2xdEJhBYZ0mIuHl6Ll4mt6Xh5eGNXzM0uGiO4Wlodw2m65I+NcVFXPxe4/W3Qn9J2lLBaCYmljBP4YJGQ+/sTHh4Y8seGfWajzcFWLj048IQ3I/Aj8CMooorGi8bLL0ejz6O1CNSaSdLicRoSEQmVeJQuggkT1XQ8vL0PDGcz8xYWlkwgkJaIQhCYhOwvW+A0Rsu/gvEy2LK1PNE3iJ4eHh4Y9D0PPI9bEPXXYWLjvD0sY+a4/8A/9k='); background-size: cover; background-position: center; opacity: 0.35; filter: blur(2px) brightness(0.7); transform: scale(1.05); }
+.hero-overlay { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(30,58,138,0.65) 0%, rgba(15,30,77,0.95) 100%); z-index: 1; }
+.hero-bolt { position: absolute; inset: 0; z-index: 1; opacity: 0.08; pointer-events: none; background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 24 24" fill="%23facc15"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>'); background-repeat: repeat; background-size: 180px; }
+.hero-content { position: relative; z-index: 2; text-align: center; color: white; padding: 40px 24px; max-width: 920px; }
+.hero-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(250,204,21,0.18); border: 1px solid var(--gold); color: var(--gold); padding: 8px 16px; border-radius: 999px; font-size: 0.9rem; font-weight: 700; margin-bottom: 24px; backdrop-filter: blur(4px); text-transform: uppercase; letter-spacing: 1px; }
+.hero h1 { font-size: clamp(2rem, 5vw, 3.5rem); font-weight: 800; line-height: 1.1; margin-bottom: 20px; text-shadow: 0 2px 12px rgba(0,0,0,0.35); }
+.hero h1 span { color: var(--gold); }
+.hero p { font-size: clamp(1rem, 1.5vw, 1.2rem); margin-bottom: 32px; opacity: 0.95; max-width: 740px; margin-left: auto; margin-right: auto; }
+.hero-ctas { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-bottom: 32px; }
+.btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 28px; border-radius: 8px; font-weight: 700; font-size: 1rem; transition: transform 0.2s, box-shadow 0.2s; cursor: pointer; border: none; }
+.btn-primary { background: var(--accent); color: white; box-shadow: 0 6px 20px rgba(220,38,38,0.45); }
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(220,38,38,0.55); background: var(--accent-dark); }
+.btn-outline { background: transparent; color: white; border: 2px solid white; }
+.btn-outline:hover { background: white; color: var(--primary); transform: translateY(-2px); }
+.trust-bar { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.trust-pill { display: inline-flex; align-items: center; gap: 6px; background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.3); color: white; padding: 6px 14px; border-radius: 999px; font-size: 0.85rem; font-weight: 500; backdrop-filter: blur(4px); }
+
+/* SECTIONS */
+section { padding: 80px 0; }
+.section-alt { background: var(--bg-alt); }
+.section-head { text-align: center; margin-bottom: 56px; }
+.section-head h2 { font-size: 2rem; font-weight: 700; color: var(--primary); display: inline-block; padding-bottom: 10px; border-bottom: 4px solid var(--accent); margin-bottom: 12px; }
+.section-head p { color: var(--text-muted); font-size: 1.1rem; max-width: 640px; margin: 0 auto; }
+
+/* ABOUT */
+.about-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 64px; align-items: center; }
+.about-text p { margin-bottom: 16px; font-size: 1.05rem; color: var(--text); }
+.about-text p:first-child { font-size: 1.2rem; font-weight: 500; color: var(--primary); }
+.stat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.stat { background: var(--card-bg); border: 1px solid var(--border); border-radius: 12px; padding: 24px; text-align: center; box-shadow: var(--shadow-sm); }
+.stat-value { font-size: 2rem; font-weight: 800; color: var(--accent); line-height: 1; }
+.stat-value small { font-size: 0.9rem; color: var(--text-muted); font-weight: 500; }
+.stat-label { margin-top: 8px; font-size: 0.9rem; color: var(--text-muted); font-weight: 500; }
+@media (max-width: 768px) { .about-grid { grid-template-columns: 1fr; gap: 40px; } }
+
+/* SERVICES */
+.services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.service { background: var(--card-bg); border: 1px solid var(--border); border-radius: 12px; padding: 32px 24px; transition: transform 0.25s, box-shadow 0.25s; box-shadow: var(--shadow-sm); position: relative; overflow: hidden; }
+.service::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, var(--primary), var(--accent)); transform: scaleX(0); transform-origin: left; transition: transform 0.3s; }
+.service:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); border-color: var(--accent); }
+.service:hover::before { transform: scaleX(1); }
+.service-icon { font-size: 2.2rem; margin-bottom: 16px; line-height: 1; }
+.service h3 { color: var(--primary); font-size: 1.15rem; margin-bottom: 10px; font-weight: 700; }
+.service p { color: var(--text-muted); font-size: 0.95rem; line-height: 1.55; }
+@media (max-width: 900px) { .services-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .services-grid { grid-template-columns: 1fr; } }
+
+/* REVIEWS STRIP */
+.reviews-strip { background: var(--primary); color: white; padding: 56px 0; text-align: center; position: relative; overflow: hidden; }
+.reviews-strip::before { content: ''; position: absolute; inset: 0; background-image: radial-gradient(circle at 20% 50%, var(--gold) 0%, transparent 40%), radial-gradient(circle at 80% 50%, var(--accent) 0%, transparent 40%); opacity: 0.08; }
+.reviews-strip > * { position: relative; z-index: 1; }
+.reviews-strip h3 { font-size: 1.4rem; font-weight: 700; margin-bottom: 8px; }
+.reviews-strip .big { font-size: 3rem; font-weight: 800; color: var(--gold); line-height: 1; margin-bottom: 4px; }
+.reviews-strip .sub { opacity: 0.8; font-size: 1rem; }
+.reviews-strip-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; max-width: 900px; margin: 0 auto; }
+@media (max-width: 700px) { .reviews-strip-grid { grid-template-columns: 1fr; gap: 24px; } }
+
+/* CREDENTIALS */
+.creds { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; }
+.cred { display: flex; align-items: center; gap: 10px; background: var(--card-bg); border: 1px solid var(--border); border-radius: 999px; padding: 12px 20px; box-shadow: var(--shadow-sm); font-weight: 600; color: var(--primary); }
+.cred-icon { color: var(--accent); font-size: 1.2rem; }
+
+/* WHY US */
+.why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.why { background: var(--card-bg); border: 1px solid var(--border); border-radius: 12px; padding: 28px 20px; text-align: center; box-shadow: var(--shadow-sm); }
+.why-icon { font-size: 2rem; margin-bottom: 12px; }
+.why h3 { color: var(--primary); font-size: 1.05rem; margin-bottom: 8px; font-weight: 700; }
+.why p { color: var(--text-muted); font-size: 0.9rem; line-height: 1.55; }
+@media (max-width: 900px) { .why-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .why-grid { grid-template-columns: 1fr; } }
+
+/* CONTACT */
+.contact-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 48px; align-items: start; }
+.contact-form { display: flex; flex-direction: column; gap: 16px; background: var(--card-bg); padding: 32px; border-radius: 12px; box-shadow: var(--shadow-sm); border: 1px solid var(--border); }
+.contact-form label { font-size: 0.9rem; font-weight: 600; color: var(--primary); margin-bottom: -8px; }
+.contact-form input, .contact-form textarea { padding: 12px 14px; border: 1px solid var(--border); border-radius: 8px; font-family: inherit; font-size: 1rem; background: white; transition: border-color 0.2s, box-shadow 0.2s; }
+.contact-form input:focus, .contact-form textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(220,38,38,0.15); }
+.contact-form textarea { min-height: 120px; resize: vertical; }
+.contact-form .btn { width: 100%; justify-content: center; margin-top: 8px; }
+.form-note { color: var(--text-muted); font-size: 0.85rem; margin-top: 4px; line-height: 1.5; }
+.contact-info h3 { color: var(--primary); font-size: 1.2rem; margin-bottom: 16px; font-weight: 700; }
+.contact-line { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 16px; color: var(--text); }
+.contact-line strong { display: block; color: var(--primary); font-size: 0.9rem; margin-bottom: 2px; }
+.contact-icon { font-size: 1.3rem; line-height: 1.4; }
+.map-link { display: flex; align-items: center; justify-content: center; background: var(--bg-alt); border: 1px dashed var(--muted); border-radius: 12px; padding: 32px 16px; margin-top: 24px; color: var(--primary); font-weight: 600; text-align: center; transition: background 0.2s, border-color 0.2s; }
+.map-link:hover { background: white; border-color: var(--accent); }
+@media (max-width: 900px) { .contact-grid { grid-template-columns: 1fr; } }
+
+/* CALLOUT */
+.callout { background: linear-gradient(135deg, var(--primary), var(--accent)); color: white; padding: 48px 32px; border-radius: 16px; text-align: center; margin-bottom: 40px; }
+.callout h3 { font-size: 1.6rem; font-weight: 800; margin-bottom: 8px; }
+.callout p { opacity: 0.95; margin-bottom: 24px; }
+.callout .btn { background: white; color: var(--primary); }
+.callout .btn:hover { background: var(--gold); color: var(--primary); }
+
+/* FOOTER */
+.footer { background: #0f1e4d; color: white; padding: 48px 0 24px; }
+.footer-grid { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; }
+.footer-brand { display: flex; align-items: center; gap: 12px; }
+.footer-brand .brand-logo { width: 56px; height: 56px; font-size: 1.2rem; }
+.footer-brand-text strong { display: block; font-size: 1.1rem; font-weight: 700; }
+.footer-brand-text span { font-size: 0.85rem; opacity: 0.75; }
+.footer-socials { display: flex; gap: 12px; }
+.footer-socials a { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; background: rgba(255,255,255,0.1); color: white; transition: background 0.2s, transform 0.2s; }
+.footer-socials a:hover { background: var(--gold); color: var(--primary); transform: translateY(-2px); }
+.footer-socials svg { width: 20px; height: 20px; fill: currentColor; }
+.footer-copy { border-top: 1px solid rgba(255,255,255,0.15); margin-top: 32px; padding-top: 20px; text-align: center; font-size: 0.85rem; opacity: 0.75; }
+.footer-copy a { color: var(--gold); text-decoration: underline; }
+
+/* FLOATING MESSENGER */
+.fab-msg { position: fixed; bottom: 24px; right: 24px; width: 56px; height: 56px; border-radius: 50%; background: #0084ff; color: white; display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 20px rgba(0,132,255,0.5); z-index: 100; transition: transform 0.2s, box-shadow 0.2s; }
+.fab-msg:hover { transform: scale(1.08); box-shadow: 0 10px 28px rgba(0,132,255,0.55); }
+.fab-msg svg { width: 28px; height: 28px; fill: currentColor; }
+</style>
+</head>
+<body>
+
+<header class="header" id="header">
+  <nav class="nav">
+    <a href="#home" class="brand">
+      <div class="brand-logo">ABS</div>
+      <div class="brand-name">ABS Electrics<span>Services · Leicester</span></div>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="tel:+447771956741" class="nav-cta" id="navCta">📞 Free Quote</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-bolt"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-badge">⚡ NAPIT REGISTERED · 20 YEARS EXPERIENCE</div>
+    <h1>Leicester's Most <span>Trusted Electrician</span></h1>
+    <p>ABS Electrics Services — a highly skilled NAPIT-registered electrician with 20 years of experience offering a full range of services for residential and commercial properties. 4.9★ from 110 Google reviews. 2.8K followers on Facebook. No job too big or too small.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-primary" href="tel:+447771956741">📞 Call 07771 956 741</a>
+      <a class="btn btn-outline" href="https://m.me/abselectricsservices">💬 Message on Facebook</a>
+    </div>
+    <div class="trust-bar">
+      <span class="trust-pill">★ 4.9 Google · 110 reviews</span>
+      <span class="trust-pill">2.8K Facebook followers</span>
+      <span class="trust-pill">NAPIT Registered</span>
+      <span class="trust-pill">Part P Approved</span>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt" id="about">
+  <div class="container">
+    <div class="section-head">
+      <h2>About ABS Electrics</h2>
+      <p>Leicester-based electrician — residential, commercial, fully certified.</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>A proper electrician is the difference between a job done right and a call-out you'll regret. We've been doing it right in Leicester for 20 years.</p>
+        <p>ABS Electrics Services is a highly trained, NAPIT-registered Leicester electrician offering a full range of services for both residential and commercial properties. Reviewers consistently describe our work as <em>"efficient and neatly done with no fuss"</em>, <em>"very professional"</em>, and <em>"excellent value"</em> — and it's those words, across 110 Google reviews, that make ABS the go-to electrician for Leicestershire homes and businesses.</p>
+        <p>From a single socket replacement to a full commercial rewire, from EV chargers to battery storage systems, every job is planned properly, priced properly, and finished to a standard that meets Part P building regulations. Fully insured. Fully certified. Simple.</p>
+      </div>
+      <div class="stat-grid">
+        <div class="stat"><div class="stat-value">4.9<small>★</small></div><div class="stat-label">Google · 110 reviews</div></div>
+        <div class="stat"><div class="stat-value">2.8K</div><div class="stat-label">Facebook followers</div></div>
+        <div class="stat"><div class="stat-value">20<small> yrs</small></div><div class="stat-label">Experience</div></div>
+        <div class="stat"><div class="stat-value">NAPIT</div><div class="stat-label">Fully registered</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="container">
+    <div class="section-head">
+      <h2>Our Services</h2>
+      <p>Residential &amp; commercial — every job NAPIT-registered and Part P approved.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service">
+        <div class="service-icon">🏠</div>
+        <h3>Full House Rewires</h3>
+        <p>Complete domestic rewires for older properties. New wiring, new consumer unit, new sockets and switches — certified to 18th Edition, zero compromises on safety.</p>
+      </div>
+      <div class="service">
+        <div class="service-icon">⚡</div>
+        <h3>Consumer Unit Upgrades</h3>
+        <p>Upgrade your old fuse box to a modern RCBO consumer unit. Essential if you've had nuisance trips, overheating issues, or are selling up — we quote and install within days.</p>
+      </div>
+      <div class="service">
+        <div class="service-icon">🔌</div>
+        <h3>EV Charger Installation</h3>
+        <p>OZEV-approved EV charger installs (7 kW wall-mounted or 22 kW 3-phase). All grant paperwork handled. Tethered or socket. Lead hidden where you want it.</p>
+      </div>
+      <div class="service">
+        <div class="service-icon">🔋</div>
+        <h3>Battery Storage (EESS)</h3>
+        <p>Home battery storage systems to pair with solar PV or flat-rate tariff arbitrage. Tesla, GivEnergy, Pylontech — specified, installed, and commissioned.</p>
+      </div>
+      <div class="service">
+        <div class="service-icon">📋</div>
+        <h3>EICR &amp; Electrical Testing</h3>
+        <p>Fixed-wiring EICR testing for landlords and property sales. Detailed report, remedial quote if anything fails, and a certificate that actually stands up to scrutiny.</p>
+      </div>
+      <div class="service">
+        <div class="service-icon">🏭</div>
+        <h3>Commercial Electrical</h3>
+        <p>Office, retail and industrial electrical works — LED lighting retrofits, distribution boards, small power, emergency lighting, and testing contracts.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews-strip">
+  <div class="container">
+    <div class="reviews-strip-grid">
+      <div>
+        <div class="big">4.9★</div>
+        <h3>Google</h3>
+        <div class="sub">From 110 verified reviews</div>
+      </div>
+      <div>
+        <div class="big">2.8K</div>
+        <h3>Followers</h3>
+        <div class="sub">Active Facebook page</div>
+      </div>
+      <div>
+        <div class="big">20+</div>
+        <h3>Years</h3>
+        <div class="sub">Serving Leicester homes &amp; businesses</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt" id="why">
+  <div class="container">
+    <div class="section-head">
+      <h2>Why ABS Electrics</h2>
+      <p>What's in it for you — beyond just the finished job.</p>
+    </div>
+    <div class="creds" style="margin-bottom: 40px;">
+      <div class="cred"><span class="cred-icon">✓</span>NAPIT Registered</div>
+      <div class="cred"><span class="cred-icon">✓</span>Part P Approved</div>
+      <div class="cred"><span class="cred-icon">✓</span>18th Edition</div>
+      <div class="cred"><span class="cred-icon">✓</span>Fully Insured</div>
+      <div class="cred"><span class="cred-icon">✓</span>OZEV Approved</div>
+    </div>
+    <div class="why-grid">
+      <div class="why">
+        <div class="why-icon">⚡</div>
+        <h3>Fast response</h3>
+        <p>Most enquiries quoted within 24-48 hours. Emergency work the same day where we can.</p>
+      </div>
+      <div class="why">
+        <div class="why-icon">💷</div>
+        <h3>Fixed pricing</h3>
+        <p>What we quote is what you pay. No hidden fees, no mid-job surprises, no "found more problems" padding.</p>
+      </div>
+      <div class="why">
+        <div class="why-icon">🛡️</div>
+        <h3>Certified &amp; guaranteed</h3>
+        <p>Every job comes with the right certificate (EIC or MWC) and a workmanship guarantee.</p>
+      </div>
+      <div class="why">
+        <div class="why-icon">🧹</div>
+        <h3>Neat &amp; tidy</h3>
+        <p>Reviewer words, not ours — "efficient and neatly done with no fuss". Dust sheets, hoovered after, that's the standard.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="callout">
+      <h3>Got a job in mind?</h3>
+      <p>Rewire, consumer unit upgrade, EV charger, EICR — tell us what you need and we'll quote fast.</p>
+      <a class="btn" href="tel:+447771956741">📞 Call 07771 956 741</a>
+    </div>
+    <div class="section-head">
+      <h2>Get a Free Quote</h2>
+      <p>Tell us about your project — we'll come out and give you a fair, no-obligation written quote.</p>
+    </div>
+    <div class="contact-grid">
+      <form class="contact-form" onsubmit="event.preventDefault(); alert('Thanks — we\'ll be in touch shortly.');">
+        <label for="name">Full Name *</label>
+        <input id="name" type="text" required placeholder="Your name">
+        <label for="email">Email *</label>
+        <input id="email" type="email" required placeholder="you@example.com">
+        <label for="phone">Phone (optional)</label>
+        <input id="phone" type="tel" placeholder="07…">
+        <label for="message">Your Project *</label>
+        <textarea id="message" required placeholder="Rewire, EICR, EV charger, consumer unit, commercial…"></textarea>
+        <button type="submit" class="btn btn-primary">Send Enquiry →</button>
+        <p class="form-note">We aim to respond within 24 hours. For urgent electrical issues, call directly.</p>
+      </form>
+      <div class="contact-info">
+        <h3>Contact ABS Electrics</h3>
+        <div class="contact-line">
+          <span class="contact-icon">📍</span>
+          <div><strong>Address</strong>124 Cordery Road,<br>Leicester LE5 6</div>
+        </div>
+        <div class="contact-line">
+          <span class="contact-icon">📞</span>
+          <div><strong>Phone</strong><a href="tel:+447771956741">07771 956 741</a></div>
+        </div>
+        <div class="contact-line">
+          <span class="contact-icon">💬</span>
+          <div><strong>Facebook</strong><a href="https://www.facebook.com/abselectricsservices" target="_blank" rel="noopener">facebook.com/abselectricsservices</a></div>
+        </div>
+        <div class="contact-line">
+          <span class="contact-icon">🗺️</span>
+          <div><strong>Coverage</strong>Leicester · Leicestershire · East Midlands</div>
+        </div>
+        <a class="map-link" href="https://www.google.com/maps/place/ABS+Electrics+Services/" target="_blank" rel="noopener">📍 Find Us on Google Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand-logo">ABS</div>
+        <div class="footer-brand-text">
+          <strong>ABS Electrics Services</strong>
+          <span>NAPIT-registered Leicester electrician.</span>
+        </div>
+      </div>
+      <div class="footer-socials">
+        <a href="https://www.facebook.com/abselectricsservices" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-copy">© 2026 ABS Electrics Services. All rights reserved. Demo site by <a href="https://innov8workflows.co.uk/">Innov8 Workflows</a>.</div>
+  </div>
+</footer>
+
+<a class="fab-msg" href="https://m.me/abselectricsservices" target="_blank" rel="noopener" aria-label="Chat on Messenger" title="Chat on Messenger">
+  <svg viewBox="0 0 24 24"><path d="M12 0C5.373 0 0 4.974 0 11.111c0 3.498 1.744 6.614 4.469 8.652V24l4.088-2.242c1.092.3 2.246.464 3.443.464 6.627 0 12-4.974 12-11.111S18.627 0 12 0zm1.191 14.963l-3.055-3.262-5.963 3.262L10.732 8.33l3.13 3.262L19.752 8.33l-6.561 6.633z"/></svg>
+</a>
+
+<script>
+const header = document.getElementById('header');
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 10) header.classList.add('scrolled'); else header.classList.remove('scrolled');
+});
+const hamburger = document.getElementById('hamburger');
+const navLinks = document.getElementById('navLinks');
+const navCta = document.getElementById('navCta');
+hamburger.addEventListener('click', () => {
+  navLinks.classList.toggle('open');
+  navCta.classList.toggle('open');
+});
+navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  navLinks.classList.remove('open');
+  navCta.classList.remove('open');
+}));
+</script>
+
+</body>
+</html>
